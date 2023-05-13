@@ -17,7 +17,7 @@ The options in Update v1 are:
 * base64encoded
 * base64decoded *(beta)*
 ### [Requirements](https://github.com/cornusandu/Code-Editor-Pack/wiki#requirements)
-The [requirements](https://github.com/cornusandu/Code-Editor-Pack/wiki#requirements)for the **Code-Editor-Pack** can be found in the **requirements.txt** file and are the following:
+The [requirements](https://github.com/cornusandu/Code-Editor-Pack/wiki#requirements) for the **Code-Editor-Pack** can be found in the **requirements.txt** file and are the following:
 * os
 * colorama
 ## Q&A
