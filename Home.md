@@ -1,4 +1,4 @@
-# Code-Editor-Pack
+# [Code-Editor-Pack](https://github.com/cornusandu/Code-Editor-Pack)
 ## Purpose
 The purpose of the **Code-Editor-Pack** is editing files with large or small amount of contents fast, while making little or many, small or big changes to a file.
 ## Language
@@ -16,8 +16,8 @@ The options in Update v1 are:
 * no numbers
 * base64encoded
 * base64decoded *(beta)*
-### Requirements
-The requirements for the **Code-Editor-Pack** can be found in the **requirements.txt** file and are the following:
+### [Requirements](https://github.com/cornusandu/Code-Editor-Pack/wiki#requirements)
+The [requirements](https://github.com/cornusandu/Code-Editor-Pack/wiki#requirements)for the **Code-Editor-Pack** can be found in the **requirements.txt** file and are the following:
 * os
 * colorama
 ## Q&A
