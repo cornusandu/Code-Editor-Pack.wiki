@@ -8,7 +8,7 @@ The requirements for the **Code-Editor-Pack** can be found in the **requirements
 * os
 * colorama
 # Help
-## Update v1
+## [Update v1](https://github.com/cornusandu/Code-Editor-Pack/releases/tag/Verified-Release)
 ### Options
 The options in Update v1 are:
 * uppercase
